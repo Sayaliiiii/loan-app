@@ -1,16 +1,35 @@
-# practice
+# Practice – Flutter Application
 
-A new Flutter project.
+This repository contains a Flutter mobile application developed as part of a technical
+assignment.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📦 Project Overview
 
-A few resources to get you started if this is your first Flutter project:
+The application includes:
+- Authentication flow (Phone + OTP – mock)
+- Dashboard with statistics and recent applications
+- Loan application listing with basic interactions
+- API integration using static JSON endpoints
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🔗 GitHub Repository
+
+https://github.com/Sayaliiiii/loan-app
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Flutter SDK (stable)
+- Android Studio / VS Code
+- Android Emulator or physical device
+
+Verify setup:
+```bash
+flutter doctor
+
+
